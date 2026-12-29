@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Swarnika shrivastava
 - 🌱 I’m currently learning **Microsoft Fabric** , Azure, AWS.
-- 💞️ I’m looking to collaborate in Software development/ web development 
 - 📫 How to reach me: swarnikashrivastava1@gmail.com
+
   
 
 <!---
